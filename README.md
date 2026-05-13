@@ -1,16 +1,27 @@
-# React + Vite
+# 艺境装饰 - 企业展示型网站 Demo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React + Vite 构建的企业官网 Demo，用于展示外包接单能力。
 
-Currently, two official plugins are available:
+## 在线演示
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 [corporate-demo-sigma.vercel.app](https://corporate-demo-sigma.vercel.app)
 
-## React Compiler
+## 包含页面
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **首页** — 大横幅、公司简介、核心优势
+- **关于我们** — 发展历程、团队介绍、价值观
+- **服务项目** — 6项装修服务、服务流程
+- **联系我们** — 公司信息、在线咨询表单
 
-## Expanding the ESLint configuration
+## 技术栈
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 18 + React Router
+- Vite
+- 纯 CSS（响应式设计）
+
+## 本地运行
+
+```bash
+npm install
+npm run dev
+```
